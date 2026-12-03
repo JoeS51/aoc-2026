@@ -1,0 +1,13 @@
+# Rust
+target/
+
+# C
+build/
+*.o
+*.dSYM/
+
+# Editors / OS
+.DS_Store
+.vscode/
+.idea/
+*.swp
